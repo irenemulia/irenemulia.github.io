@@ -832,3 +832,11 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.5rem); }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Privacy page ---------- */
+.footer a { color: inherit; }
+.legal { max-width: 720px; padding-top: 120px; padding-bottom: 48px; }
+.legal h1 { font-size: clamp(2.2rem, 5vw, 3rem); margin-top: 8px; }
+.legal h2 { font-size: 1.25rem; margin: 36px 0 8px; }
+.legal p { color: var(--muted); }
+.legal-updated { font-size: 0.8rem; margin-top: 8px; }
