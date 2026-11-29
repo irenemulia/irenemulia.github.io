@@ -767,8 +767,6 @@ h2 { font-size: clamp(1.9rem, 4.2vw, 2.5rem); }
 /* ---------- Footer & back to top ---------- */
 .footer { padding: 40px 0; color: var(--muted); font-size: 0.82rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.footer-privacy { flex-basis: 100%; font-size: 0.76rem; opacity: 0.85; }
-.footer-privacy a { color: inherit; text-decoration: underline; }
 
 .to-top {
   position: fixed;
